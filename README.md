@@ -125,7 +125,7 @@ Community
 
 Get beta updates, report bugs, request features, share feedback and connect with other users.
 
-Discord: https://discord.gg/M9kXyfSaVc
+Discord: https://discord.gg/HPrxtcz67c
 
 Version
 
