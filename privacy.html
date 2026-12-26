@@ -1,55 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Grid-Pro Camera</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1f2328;
+      --muted: #59636e;
+      --border: #d0d7de;
+      --code-bg: #f6f8fa;
+      --link: #0969da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --fg: #e6edf3;
+        --muted: #9198a1;
+        --border: #30363d;
+        --code-bg: #161b22;
+        --link: #58a6ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.9rem;
+      margin: 0 0 0.25rem;
+      line-height: 1.25;
+    }
+    .effective-date {
+      color: var(--muted);
+      margin: 0 0 1.5rem;
+      font-size: 0.95rem;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin: 2rem 0 0.75rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+    p, li { margin: 0 0 0.75rem; }
+    ul {
+      padding-left: 1.4rem;
+      margin: 0.5rem 0 1rem;
+    }
+    code {
+      background: var(--code-bg);
+      padding: 0.12rem 0.35rem;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta-note { color: var(--muted); font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy &mdash; Grid-Pro Camera</h1>
+    <p class="effective-date"><strong>Effective Date:</strong> December 26, 2026</p>
 
+    <p>
+      This Privacy Policy applies to the <strong>Grid-Pro Camera</strong> application (the "App")
+      developed by <strong>GridProdev</strong>. We are committed to protecting your privacy and
+      ensuring you have a secure experience when using our application.
+    </p>
 
-**Privacy Policy — Grid-Pro Camera**  
-**Effective Date:** December 26, 2026
+    <h2>1. Information Collection and Use</h2>
+    <p>
+      Grid-Pro Camera does <strong>not</strong> require you to create an account or provide personal
+      details such as your name, email address, phone number, or location. All photos, videos,
+      audio, and camera processing stay on your device (except if you manually start local-network
+      <strong>OBS RTSP Webcam</strong> streaming to your own computer, described in Section 3).
+      We do <strong>not</strong> use advertising networks, analytics frameworks, or cross-app
+      tracking tools.
+    </p>
+    <p>
+      To fairly provide and enforce our optional <strong>7-day shared free trial</strong>
+      (preventing trial resets via clearing app data, reinstalling the App, or changing the device
+      clock), the App processes the following limited technical data through Google Firebase:
+    </p>
+    <ul>
+      <li>
+        <strong>Hashed Device Identifier:</strong> A one-way <strong>SHA-256 cryptographic hash</strong>
+        computed on your device from the App's package name, your Android device ID
+        (<code>ANDROID_ID</code>), and an app-specific salt. Your raw <code>ANDROID_ID</code> is
+        never uploaded or stored.
+      </li>
+      <li>
+        <strong>Anonymous Authentication Identifier:</strong> A randomly generated Firebase Anonymous
+        Authentication ID created silently in the background solely to authorize database requests.
+        It is not linked to your name, email, or Google account.
+      </li>
+      <li>
+        <strong>Trial &amp; Time-Check Timestamps:</strong> Server-generated timestamps recording
+        when a free trial first begins (only after you activate a trial-protected feature) and
+        server time-check timestamps used to detect device clock tampering.
+      </li>
+      <li>
+        <strong>Network Metadata:</strong> Standard connection metadata (such as IP address)
+        processed transiently by Google Firebase over encrypted HTTPS/TLS connections to fulfill
+        requests.
+      </li>
+    </ul>
+    <p>
+      We do <strong>not</strong> sell, rent, or share this data for advertising or marketing. Once
+      lifetime <strong>Grid Pro Creative Pack</strong> ownership is verified on your device,
+      ongoing cloud trial sync checks are skipped during normal use.
+      <em class="meta-note">
+        (If you clear app data or reinstall, one brief read-only check may run before Google Play
+        finishes restoring your lifetime purchase.)
+      </em>
+    </p>
 
-This Privacy Policy applies to the **Grid-Pro Camera** application (the "App") developed by **GridProdev**. We are committed to protecting your privacy and ensuring you have a secure experience when using our application.
+    <h2>2. Required Permissions</h2>
+    <p>To provide its core functionality, the App requests the following device permissions:</p>
+    <ul>
+      <li>
+        <strong>Camera (<code>CAMERA</code>):</strong> Required to capture photographs and record
+        videos. Visual data from the camera sensor is processed locally on your device in real time.
+      </li>
+      <li>
+        <strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Required to capture audio while
+        recording video. Audio is processed and saved alongside the video file locally on your device.
+      </li>
+      <li>
+        <strong>Legacy Storage (<code>WRITE_EXTERNAL_STORAGE</code>, Android 9 and lower only):</strong>
+        Required on older Android versions to save captured photographs and videos directly to your
+        device's local storage (e.g., <code>DCIM/Camera</code>). On newer Android versions, the App
+        writes media via system storage APIs without scanning, collecting, or uploading your existing
+        files.
+      </li>
+      <li>
+        <strong>Motion Sensors (<code>HIGH_SAMPLING_RATE_SENSORS</code>):</strong> Used strictly
+        on-device to read gyroscope/accelerometer data for video stabilization (Grid EIS and
+        Horizontal Lock). Sensor data is never transmitted or stored.
+      </li>
+      <li>
+        <strong>Network &amp; Wi-Fi State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>,
+        <code>ACCESS_WIFI_STATE</code>):</strong> Required to verify Google Play Billing purchases,
+        perform limited trial-status checks with Google Firebase, and establish local-network
+        <strong>OBS RTSP Webcam</strong> streaming when enabled by the user.
+      </li>
+      <li>
+        <strong>Google Play Billing (<code>com.android.vending.BILLING</code>):</strong> Required to
+        process and restore the optional one-time <strong>Grid Pro Creative Pack</strong> purchase
+        through Google Play.
+      </li>
+      <li>
+        <strong>Vibration (<code>VIBRATE</code>):</strong> Used locally for optional haptic feedback
+        on camera controls.
+      </li>
+    </ul>
 
-#### 1. Information Collection and Use
-Grid-Pro Camera does **not** require you to create an account or provide personal details such as your name, email address, phone number, or location. All photos, videos, audio, and camera processing stay on your device (except if you manually start local-network **OBS RTSP Webcam** streaming to your own computer, described in Section 3). We do **not** use advertising networks, analytics frameworks, or cross-app tracking tools.
+    <h2>3. Data Processing, Storage, and Retention</h2>
+    <p>
+      All media processing &mdash; including image signal processing, LUT (Look-Up Table)
+      application, stabilization, and video encoding &mdash; happens completely on-device. Your
+      photos, videos, and audio recordings are saved directly to your local device storage, and we
+      do not have access to or back up your media files.
+    </p>
+    <p>
+      If you manually enable <strong>OBS RTSP Webcam</strong>, live video is transmitted directly
+      over your local Wi-Fi or USB-tethered network to the receiving device you configure; it is
+      never routed through or stored on our servers or Google Firebase.
+    </p>
+    <p>
+      Trial verification data (the SHA-256 hashed device identifier, anonymous authentication ID,
+      and server timestamps) is transmitted over encrypted <strong>HTTPS/TLS</strong> connections
+      and stored in <strong>Google Cloud Firestore</strong> in the
+      <strong><code>asia-south1</code> (Mumbai, India)</strong> region, protected by strict security
+      rules that prevent listing, modifying, or deleting trial records from the client.
+    </p>
+    <p>
+      Because trial verification records exist to prevent repeated free-trial abuse, clearing app
+      data or uninstalling the App does <strong>not</strong> automatically erase the hashed trial
+      start record.
+    </p>
 
-To fairly provide and enforce our optional **7-day shared free trial** (preventing trial resets via clearing app data, reinstalling the App, or changing the device clock), the App processes the following limited technical data through Google Firebase:
-- **Hashed Device Identifier:** A one-way **SHA-256 cryptographic hash** computed on your device from the App's package name, your Android device ID (`ANDROID_ID`), and an app-specific salt. Your raw `ANDROID_ID` is never uploaded or stored.
-- **Anonymous Authentication Identifier:** A randomly generated Firebase Anonymous Authentication ID created silently in the background solely to authorize database requests. It is not linked to your name, email, or Google account.
-- **Trial & Time-Check Timestamps:** Server-generated timestamps recording when a free trial first begins (only after you activate a trial-protected feature) and server time-check timestamps used to detect device clock tampering.
-- **Network Metadata:** Standard connection metadata (such as IP address) processed transiently by Google Firebase over encrypted HTTPS/TLS connections to fulfill requests.
+    <h2>4. Third-Party Services</h2>
+    <p>
+      The App does <strong>not</strong> integrate with any advertising networks, analytics platforms,
+      or social media SDKs. It uses only the following Google services strictly for core app
+      functionality, purchase verification, and trial integrity:
+    </p>
+    <ul>
+      <li>
+        <strong>Google Firebase (Firebase Authentication &amp; Cloud Firestore):</strong> Used as a
+        service provider for anonymous authorization and free-trial verification/anti-fraud. Data is
+        processed under Google's security and privacy standards.
+      </li>
+      <li>
+        <strong>Google Play Billing:</strong> Used to process and restore the optional one-time
+        <strong>Grid Pro Creative Pack</strong> purchase. All payment details are handled directly
+        by Google Play; the App never receives or stores your payment card or billing credentials.
+      </li>
+    </ul>
+    <p>
+      For more information on how Google handles data, please review
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+        Google's Privacy Policy
+      </a>.
+    </p>
 
-We do **not** sell, rent, or share this data for advertising or marketing. Once lifetime **Grid Pro Creative Pack** ownership is verified on your device, ongoing cloud trial sync checks are skipped during normal use. *(If you clear app data or reinstall, one brief read-only check may run before Google Play finishes restoring your lifetime purchase.)*
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Grid-Pro Camera is a general-audience photography application and is <strong>not</strong>
+      directed to children under the age of 13. We do not collect names, emails, contact details,
+      profiles, advertising IDs, or media from users, and we do not knowingly collect personally
+      identifiable information from children under 13 &mdash; or from minors below the applicable
+      age of digital consent under local law (such as 16 in certain EU countries or 18 under India's
+      Digital Personal Data Protection Act) without required parental consent. If you are a parent
+      or guardian and believe your child's data has been processed inappropriately, please contact
+      us at <a href="mailto:clunos179@gmail.com"><strong>clunos179@gmail.com</strong></a> so we
+      can review and address your request.
+    </p>
 
-#### 2. Required Permissions
-To provide its core functionality, the App requests the following device permissions:
-- **Camera (`CAMERA`):** Required to capture photographs and record videos. Visual data from the camera sensor is processed locally on your device in real time.
-- **Microphone (`RECORD_AUDIO`):** Required to capture audio while recording video. Audio is processed and saved alongside the video file locally on your device.
-- **Legacy Storage (`WRITE_EXTERNAL_STORAGE`, Android 9 and lower only):** Required on older Android versions to save captured photographs and videos directly to your device's local storage (e.g., `DCIM/Camera`). On newer Android versions, the App writes media via system storage APIs without scanning, collecting, or uploading your existing files.
-- **Motion Sensors (`HIGH_SAMPLING_RATE_SENSORS`):** Used strictly on-device to read gyroscope/accelerometer data for video stabilization (Grid EIS and Horizontal Lock). Sensor data is never transmitted or stored.
-- **Network & Wi-Fi State (`INTERNET`, `ACCESS_NETWORK_STATE`, `ACCESS_WIFI_STATE`):** Required to verify Google Play Billing purchases, perform limited trial-status checks with Google Firebase, and establish local-network **OBS RTSP Webcam** streaming when enabled by the user.
-- **Google Play Billing (`com.android.vending.BILLING`):** Required to process and restore the optional one-time **Grid Pro Creative Pack** purchase through Google Play.
-- **Vibration (`VIBRATE`):** Used locally for optional haptic feedback on camera controls.
+    <h2>6. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. We will notify you of any changes by
+      posting the updated Privacy Policy on this page and updating the "Effective Date" at the top
+      of this document.
+    </p>
 
-#### 3. Data Processing, Storage, and Retention
-All media processing — including image signal processing, LUT (Look-Up Table) application, stabilization, and video encoding — happens completely on-device. Your photos, videos, and audio recordings are saved directly to your local device storage, and we do not have access to or back up your media files.
-
-If you manually enable **OBS RTSP Webcam**, live video is transmitted directly over your local Wi-Fi or USB-tethered network to the receiving device you configure; it is never routed through or stored on our servers or Google Firebase.
-
-Trial verification data (the SHA-256 hashed device identifier, anonymous authentication ID, and server timestamps) is transmitted over encrypted **HTTPS/TLS** connections and stored in **Google Cloud Firestore** in the **`asia-south1` (Mumbai, India)** region, protected by strict security rules that prevent listing, modifying, or deleting trial records from the client.
-
-Because trial verification records exist to prevent repeated free-trial abuse, clearing app data or uninstalling the App does **not** automatically erase the hashed trial start record.
-
-#### 4. Third-Party Services
-The App does **not** integrate with any advertising networks, analytics platforms, or social media SDKs. It uses only the following Google services strictly for core app functionality, purchase verification, and trial integrity:
-- **Google Firebase (Firebase Authentication & Cloud Firestore):** Used as a service provider for anonymous authorization and free-trial verification/anti-fraud. Data is processed under Google's security and privacy standards.
-- **Google Play Billing:** Used to process and restore the optional one-time **Grid Pro Creative Pack** purchase. All payment details are handled directly by Google Play; the App never receives or stores your payment card or billing credentials.
-
-For more information on how Google handles data, please review [Google's Privacy Policy](https://policies.google.com/privacy).
-
-#### 5. Children's Privacy
-Grid-Pro Camera is a general-audience photography application and is **not** directed to children under the age of 13. We do not collect names, emails, contact details, profiles, advertising IDs, or media from users, and we do not knowingly collect personally identifiable information from children under 13 — or from minors below the applicable age of digital consent under local law (such as 16 in certain EU countries or 18 under India's Digital Personal Data Protection Act) without required parental consent. If you are a parent or guardian and believe your child's data has been processed inappropriately, please contact us at **clunos179@gmail.com** so we can review and address your request.
-
-#### 6. Changes to This Privacy Policy
-We may update this Privacy Policy from time to time. We will notify you of any changes by posting the updated Privacy Policy on this page and updating the "Effective Date" at the top of this document.
-
-#### 7. Contact Us & Data Requests
-If you have any questions, suggestions, or privacy/data requests regarding this Privacy Policy or the limited hashed trial data processed by the App, please contact the developer:
-
-- **Developer:** GridProdev  
-- **Email:** clunos179@gmail.com
+    <h2>7. Contact Us &amp; Data Requests</h2>
+    <p>
+      If you have any questions, suggestions, or privacy/data requests regarding this Privacy Policy
+      or the limited hashed trial data processed by the App, please contact the developer:
+    </p>
+    <ul>
+      <li><strong>Developer:</strong> GridProdev</li>
+      <li><strong>Email:</strong> <a href="mailto:clunos179@gmail.com">clunos179@gmail.com</a></li>
+    </ul>
+  </main>
+</body>
+</html>
